@@ -1,2 +1,3 @@
-# lite-file-sharing-t51l
-Automated issue comment bot repository
+# Lite File Sharing T51L
+
+Automated issue comment bot repository.
